@@ -14,7 +14,7 @@ Moore Machine은 현재의 상태에 의해 출력이 결정되는 스테이트 
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image162.png"> </p>
+<p align="center"> <img src="./../../../img/State_machine_image162.png"> </p>
 
 <br><br>
 
@@ -22,7 +22,7 @@ Moore Machine은 현재의 상태에 의해 출력이 결정되는 스테이트 
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image163.png"> </p>
+<p align="center"> <img src="./../../../img/State_machine_image163.png"> </p>
 
 <br><br>
 
@@ -125,7 +125,7 @@ END HB;
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image164.png"> </p>
+<p align="center"> <img src="./../../../img/State_machine_image164.png"> </p>
 
 <br><br>
 
@@ -154,7 +154,7 @@ Mealy Machine은 Moore Machine이 State에 의해서 출력이 결정되는 것�
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image165.png"> </p>
+<p align="center"> <img src="./../../../img/State_machine_image165.png"> </p>
 
 <br><br>
 
@@ -162,7 +162,7 @@ Mealy Machine은 Moore Machine이 State에 의해서 출력이 결정되는 것�
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image166.png"> </p>
+<p align="center"> <img src="./../../../img/State_machine_image166.png"> </p>
 
 <br><br>
 
@@ -262,7 +262,7 @@ END HB;
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image167.png"> </p>
+<p align="center"> <img src="./../../../img/State_machine_image167.png"> </p>
 
 <br><br>
 

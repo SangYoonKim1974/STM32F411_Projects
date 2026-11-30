@@ -10,9 +10,9 @@
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image126.png"> </p>
+<p align="center"> <img src="./../../../img/Counter_image126.png"> </p>
 
-<p align="center"> <img src="../vhdl-media/image127.png"> </p>
+<p align="center"> <img src="./../../../img/Counter_image127.png"> </p>
 
 <br><br>
 
@@ -39,7 +39,7 @@ HBE-Combo III 장비를 이용한 실험에서는 클럭의 주기가 매우 느
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image133.png"> </p>
+<p align="center"> <img src="./../../../img/Counter_image133.png"> </p>
 
 <br><br>
 
@@ -51,7 +51,7 @@ HBE-Combo III 장비를 이용한 실험에서는 클럭의 주기가 매우 느
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image134-1.png"> </p>
+<p align="center"> <img src="./../../../img/Counter_image134-1.png"> </p>
 
 <br><br>
 
@@ -237,7 +237,7 @@ END HB;
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image148.png"> </p>
+<p align="center"> <img src="./../../../img/Counter_image148.png"> </p>
 
 <br><br>
 
@@ -265,7 +265,7 @@ END HB;
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image149.png"> </p>
+<p align="center"> <img src="./../../../img/Counter_image149.png"> </p>
 
 <br><br>
 
@@ -275,7 +275,7 @@ END HB;
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image150.png"> </p>
+<p align="center"> <img src="./../../../img/Counter_image150.png"> </p>
 
 <br><br>
 
@@ -381,7 +381,7 @@ END HB;
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image151.png"> </p>
+<p align="center"> <img src="./../../../img/Counter_image151.png"> </p>
 
 <br><br>
 

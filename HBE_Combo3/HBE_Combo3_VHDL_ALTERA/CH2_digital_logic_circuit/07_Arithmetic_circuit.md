@@ -130,7 +130,7 @@ X         1 0 1 ₂
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image83.png"> </p>
+<p align="center"> <img src="./../../../img/arithmetic_circuit_image83.png"> </p>
 
 <br><br>
 
@@ -214,7 +214,7 @@ END HB;
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image84.png"> </p>
+<p align="center"> <img src="./../../../img/arithmetic_circuit_image84.png"> </p>
 
 <br><br>
 
@@ -266,7 +266,7 @@ END HB;
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image85.png"> </p>
+<p align="center"> <img src="./../../../img/arithmetic_circuit_image85.png"> </p>
 
 <br><br>
 
@@ -375,7 +375,7 @@ END HB;
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image87.png"> </p>
+<p align="center"> <img src="./../../../img/arithmetic_circuit_image87.png"> </p>
 
 <br><br>
 
@@ -456,7 +456,7 @@ END HB;
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image88.png"> </p>
+<p align="center"> <img src="./../../../img/arithmetic_circuit_image88.png"> </p>
 
 <br><br>
 
@@ -494,7 +494,7 @@ ALU(Arithmetic Logic Unit)는 데이터간의 수학적, 논리적 연산을 수
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image89.png"> </p>
+<p align="center"> <img src="./../../../img/arithmetic_circuit_image89.png"> </p>
 
 <br><br>
 

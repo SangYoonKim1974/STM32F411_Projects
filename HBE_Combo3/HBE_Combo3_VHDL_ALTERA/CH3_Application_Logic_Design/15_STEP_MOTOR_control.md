@@ -171,7 +171,7 @@ END HB;
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image190.jpeg"> </p>
+<p align="center"> <img src="./../../../img/step_motor_control_image190.jpeg"> </p>
 
 <br><br>
 
@@ -350,7 +350,7 @@ END HB;
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image191.jpeg"> </p>
+<p align="center"> <img src="./../../../img/step_motor_control_image191.jpeg"> </p>
 
 <br><br>
 

@@ -14,7 +14,7 @@
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image152.png"> </p>
+<p align="center"> <img src="./../../../img/Register_image152.png"> </p>
 
 <br><br>
 
@@ -114,7 +114,7 @@ END HB;
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image153.png"> </p>
+<p align="center"> <img src="./../../../img/Register_image153.png"> </p>
 
 <br><br>
 
@@ -145,7 +145,7 @@ END HB;
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image154.png"> </p>
+<p align="center"> <img src="./../../../img/Register_image154.png"> </p>
 
 <br><br>
 
@@ -157,7 +157,7 @@ CLRN이 0의 데이터를 갖고 있을 때 모든 레지스터는 초기화가 
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image155.png"> </p>
+<p align="center"> <img src="./../../../img/Register_image155.png"> </p>
 
 <br><br>
 
@@ -244,7 +244,7 @@ END HB;
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image156.png"> </p>
+<p align="center"> <img src="./../../../img/Register_image156.png"> </p>
 
 <br><br>
 
@@ -272,7 +272,7 @@ HBE-Combo III 장비에 다운로딩 하고, 동작을 살펴보며 위의 로�
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image157.png"> </p>
+<p align="center"> <img src="./../../../img/Register_image157.png"> </p>
 
 <br><br>
 
@@ -280,7 +280,7 @@ HBE-Combo III 장비에 다운로딩 하고, 동작을 살펴보며 위의 로�
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image158.png"> </p>
+<p align="center"> <img src="./../../../img/Register_image158.png"> </p>
 
 <br><br>
 
@@ -367,7 +367,7 @@ END HB;
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image159.jpeg"> </p>
+<p align="center"> <img src="./../../../img/Register_image159.jpeg"> </p>
 
 <br><br>
 
@@ -398,7 +398,7 @@ END HB;
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image160.png"> </p>
+<p align="center"> <img src="./../../../img/Register_image160.png"> </p>
 
 <br><br>
 
@@ -503,7 +503,7 @@ END HB;
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image160-1.png"> </p>
+<p align="center"> <img src="./../../../img/Register_image160-1.png"> </p>
 
 <br><br>
 

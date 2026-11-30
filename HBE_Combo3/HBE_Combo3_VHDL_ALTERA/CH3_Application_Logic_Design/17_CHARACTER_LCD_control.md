@@ -11,7 +11,7 @@ HBE-Combo III에 장착되어 사용되는 Character LCD는 VFD(Vacuum Fluoresce
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image193.png"> </p>
+<p align="center"> <img src="./../../../img/character_LCD_control_image193.png"> </p>
 
 <br><br>
 
@@ -83,7 +83,7 @@ VFD에 전원을 인가해서 문자를 표시하는 흐름을 순서대로 나�
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image194.png"> </p>
+<p align="center"> <img src="./../../../img/character_LCD_control_image194.png"> </p>
 
 <br><br>
 
@@ -345,7 +345,7 @@ END HB;
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image195.png"> </p>
+<p align="center"> <img src="../../../../img/character_LCD_control_image195.png"> </p>
 
 <br><br>
 

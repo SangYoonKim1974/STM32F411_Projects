@@ -6,7 +6,7 @@
 
 <br><br>
 
-<p align="center"> <img src="./../../../img/app_Logic_design_image172.png"> </p>
+<p align="center"> <img src="./../../../img/7_segment_control_image172.png"> </p>
 
 <br><br>
 
@@ -15,7 +15,7 @@
 
 <br><br>
 
-<p align="center"> <img src="./../../../img/app_Logic_design_image173.png"> </p>
+<p align="center"> <img src="./../../../img/7_segment_control_image173.png"> </p>
 
 <br><br>
 
@@ -63,7 +63,7 @@ Seg_dat <= “11100000”;
 
 <br><br>
 
-<p align="center"> <img src="./../../../img/app_Logic_design_image174-0.png"> </p>
+<p align="center"> <img src="./../../../img/7_segment_control_image174-0.png"> </p>
 
 <br><br>
 
@@ -217,7 +217,7 @@ RESETN의 신호 후에 첫 번째 클럭이 발생하였을 때, SEG_COM의 값
 
 <br><br>
 
-<p align="center"> <img src="./../../../img/app_Logic_design_image189.jpeg"> </p>
+<p align="center"> <img src="./../../../img/7_segment_control_image189.jpeg"> </p>
 
 <br><br>
 

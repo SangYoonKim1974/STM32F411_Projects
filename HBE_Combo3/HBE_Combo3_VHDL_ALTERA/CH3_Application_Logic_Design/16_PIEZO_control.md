@@ -119,7 +119,7 @@ END HB;
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image192.jpeg"> </p>
+<p align="center"> <img src="./../../../img/piezo_control_image192.jpeg"> </p>
 
 <br><br>
 

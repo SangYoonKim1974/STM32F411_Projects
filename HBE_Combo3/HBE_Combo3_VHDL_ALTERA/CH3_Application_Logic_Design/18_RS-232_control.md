@@ -10,7 +10,7 @@ UART(Universal Asynchronous Receiver and Transmitter)는 비동기 통신의 스
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image205.png"> </p>
+<p align="center"> <img src="./../../../img/RS_232_control_image205.png"> </p>
 
 <br><br>
 
@@ -550,7 +550,7 @@ END HB;
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image206.png"> </p>
+<p align="center"> <img src="./../../../img/RS_232_control_image206.png"> </p>
 
 <br><br>
 

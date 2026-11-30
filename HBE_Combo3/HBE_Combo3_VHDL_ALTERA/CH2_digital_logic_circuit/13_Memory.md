@@ -9,7 +9,7 @@
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image168.png"> </p>
+<p align="center"> <img src="./../../../img/Memory_image168.png"> </p>
 
 <br><br>
 
@@ -93,7 +93,7 @@ HBE-Combo III 장비에 구성되어 있는 SRAM은 Address 비트가 18비트�
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image169.png"> </p>
+<p align="center"> <img src="./../../../img/Memory_image169.png"> </p>
 
 <br><br>
 
@@ -120,7 +120,7 @@ SRAM을 제어할 때에는 SRAM에 데이터를 쓸 것인지 또는 읽을 것
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image170.png"> </p>
+<p align="center"> <img src="./../../../img/Memory_image170.png"> </p>
 
 <br><br>
 
@@ -128,7 +128,7 @@ SRAM을 제어할 때에는 SRAM에 데이터를 쓸 것인지 또는 읽을 것
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image171.png"> </p>
+<p align="center"> <img src="./../../../img/Memory_image171.png"> </p>
 
 <br><br>
 

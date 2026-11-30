@@ -10,7 +10,7 @@
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image104.png"> </p>
+<p align="center"> <img src="./../../../img/ff_applications_image104.png"> </p>
 
 <br><br>
 
@@ -18,7 +18,7 @@
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image105.png"> </p>
+<p align="center"> <img src="./../../../img/ff_applications_image105.png"> </p>
 
 <br><br>
 
@@ -35,9 +35,9 @@
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image106.png"> </p>
+<p align="center"> <img src="./../../../img/ff_applications_image106.png"> </p>
 
-<p align="center"> <img src="../vhdl-media/image107.png"> </p>
+<p align="center"> <img src="./../../../img/ff_applications_image107.png"> </p>
 
 <br><br>
 
@@ -93,7 +93,7 @@ S-R 플립플롭은 S-R 래치에 클럭의 입력이라는 부분을 추가했�
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image108.png"> </p>
+<p align="center"> <img src="./../../../img/ff_applications_image108.png"> </p>
 
 <br><br>
 
@@ -114,7 +114,7 @@ S-R 플립플롭은 S-R 래치에 클럭의 입력이라는 부분을 추가했�
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image110.png"> </p>
+<p align="center"> <img src="./../../../img/ff_applications_image110.png"> </p>
 
 <br><br>
 
@@ -199,7 +199,7 @@ S와 R에 데이터를 입력하고, CLK의 Rising Edge에서 Q의 값이 출력
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image111.png"> </p>
+<p align="center"> <img src="./../../../img/ff_applications_image111.png"> </p>
 
 <br><br>
 
@@ -224,7 +224,7 @@ S와 R에 데이터를 입력하고, CLK의 Rising Edge에서 Q의 값이 출력
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image112.png"> </p>
+<p align="center"> <img src="./../../../img/ff_applications_image112.png"> </p>
 
 <br><br>
 
@@ -236,10 +236,10 @@ J-K 플립플롭은 J=K=1인 조건에서 모호한 출력 상태를 갖지 않�
   
 | J | K | CLK | Q | 
 |:----:|:----:|:----:|:----:|
-| 0 | 0 | ![](../vhdl-media/image109.png) | Q(이전 값) | 
-| 1 | 0 | ![](../vhdl-media/image109.png) | 1 | 
-| 0 | 1 | ![](../vhdl-media/image109.png) | 0 | 
-| 1 | 1 | ![](../vhdl-media/image109.png) | /Q(이전 값 토글) |
+| 0 | 0 | ![](./../../../img/ff_applications_image109.png) | Q(이전 값) | 
+| 1 | 0 | ![](./../../../img/ff_applications_image109.png) | 1 | 
+| 0 | 1 | ![](./../../../img/ff_applications_image109.png) | 0 | 
+| 1 | 1 | ![](./../../../img/ff_applications_image109.png) | /Q(이전 값 토글) |
 
 </div>
 
@@ -247,7 +247,7 @@ J-K 플립플롭은 J=K=1인 조건에서 모호한 출력 상태를 갖지 않�
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image114.png"> </p>
+<p align="center"> <img src="./../../../img/ff_applications_image114.png"> </p>
 
 <br><br>
 
@@ -334,7 +334,7 @@ J 와 K 에 데이터를 입력하고, CLK 의 Rising Edge 에서 Q 의 값이 �
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image115.png"> </p>
+<p align="center"> <img src="./../../../img/ff_applications_image115.png"> </p>
 
 <br><br>
 
@@ -359,7 +359,7 @@ J 와 K 에 데이터를 입력하고, CLK 의 Rising Edge 에서 Q 의 값이 �
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image116.png"> </p>
+<p align="center"> <img src="./../../../img/ff_applications_image116.png"> </p>
 
 <br><br>
 
@@ -372,8 +372,8 @@ D 플립플롭은 S-R 플립플롭이나 J-K 플립플롭과는 달리 오직 �
   
 | D | CLK | Q | 
 |:----:|:----:|:----:|
-| 0 | ![](../vhdl-media/image109.png) | 0 | 
-| 1 | ![](../vhdl-media/image109.png) | 1 | 
+| 0 | ![](./../../../img/ff_applications_image109.png) | 0 | 
+| 1 | ![](./../../../img/ff_applications_image109.png) | 1 | 
 
 </div>
 
@@ -381,7 +381,7 @@ D 플립플롭은 S-R 플립플롭이나 J-K 플립플롭과는 달리 오직 �
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image118.png"> </p>
+<p align="center"> <img src="./../../../img/ff_applications_image118.png"> </p>
 
 <br><br>
 
@@ -456,7 +456,7 @@ END HB;
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image119.png"> </p>
+<p align="center"> <img src="./../../../img/ff_applications_image119.png"> </p>
 
 <br><br>
 
@@ -481,7 +481,7 @@ END HB;
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image120.png"> </p>
+<p align="center"> <img src="./../../../img/ff_applications_image120.png"> </p>
 
 <br><br>
 
@@ -491,7 +491,7 @@ END HB;
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image121.png"> </p>
+<p align="center"> <img src="./../../../img/ff_applications_image121.png"> </p>
 
 <br><br>
 
@@ -585,7 +585,7 @@ END HB;
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image122.png"> </p>
+<p align="center"> <img src="./../../../img/ff_applications_image122.png"> </p>
 
 <br><br>
 
@@ -620,7 +620,7 @@ END HB;
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image123.png"> </p>
+<p align="center"> <img src="./../../../img/ff_applications_image123.png"> </p>
 
 <br><br>
 
@@ -628,7 +628,7 @@ END HB;
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image124.png"> </p>
+<p align="center"> <img src="./../../../img/ff_applications_image124.png"> </p>
 
 <br><br>
 
@@ -717,7 +717,7 @@ END HB;
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image125.png"> </p>
+<p align="center"> <img src="./../../../img/ff_applications_image125.png"> </p>
 
 <br><br>
 
@@ -748,7 +748,7 @@ END HB;
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image126.png"> </p>
+<p align="center"> <img src="./../../../img/ff_applications_image126.png"> </p>
 
 <br><br>
 
@@ -758,7 +758,7 @@ Q0 플립플롭에서 발생한 출력 결과를 Q1 플립플롭의 클럭 입�
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image127.png"> </p>
+<p align="center"> <img src="./../../../img/ff_applications_image127.png"> </p>
 
 <br><br>
 
@@ -774,17 +774,17 @@ Q0 플립플롭에서 발생한 출력 결과를 Q1 플립플롭의 클럭 입�
   
 | CLOCK | Q2 | Q1 | Q0 | 10진 변환 |
 |:---:|:---:|:---:|:---:|:---:|
-| ![](../vhdl-media/image128.png) | 0 | 0 | 0 | 0 |
-| ![](../vhdl-media/image128.png) | 0 | 0 | 1 | 1 |
-| ![](../vhdl-media/image128.png) | 0 | 1 | 0 | 2 |
-| ![](../vhdl-media/image128.png) | 0 | 1 | 1 | 3 |
-| ![](../vhdl-media/image128.png) | 1 | 0 | 0 | 4 |
-| ![](../vhdl-media/image128.png) | 1 | 0 | 1 | 5 |
-| ![](../vhdl-media/image128.png) | 1 | 1 | 0 | 6 |
-| ![](../vhdl-media/image128.png) | 1 | 1 | 1 | 7 |
-| ![](../vhdl-media/image128.png) | 0 | 0 | 0 | 0 |
-| ![](../vhdl-media/image128.png) | 0 | 0 | 1 | 1 |
-| ![](../vhdl-media/image128.png) | 0 | 1 | 0 | 2 |
+| ![](./../../../img/ff_applications_image128.png) | 0 | 0 | 0 | 0 |
+| ![](./../../../img/ff_applications_image128.png) | 0 | 0 | 1 | 1 |
+| ![](./../../../img/ff_applications_image128.png) | 0 | 1 | 0 | 2 |
+| ![](./../../../img/ff_applications_image128.png) | 0 | 1 | 1 | 3 |
+| ![](./../../../img/ff_applications_image128.png) | 1 | 0 | 0 | 4 |
+| ![](./../../../img/ff_applications_image128.png) | 1 | 0 | 1 | 5 |
+| ![](./../../../img/ff_applications_image128.png) | 1 | 1 | 0 | 6 |
+| ![](./../../../img/ff_applications_image128.png) | 1 | 1 | 1 | 7 |
+| ![](./../../../img/ff_applications_image128.png) | 0 | 0 | 0 | 0 |
+| ![](./../../../img/ff_applications_image128.png) | 0 | 0 | 1 | 1 |
+| ![](./../../../img/ff_applications_image128.png) | 0 | 1 | 0 | 2 |
 
 </div>
   
@@ -889,7 +889,7 @@ END HB;
 ```
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image131.jpeg"> </p>
+<p align="center"> <img src="./../../../img/ff_applications_image131.jpeg"> </p>
 
 <br><br>
 

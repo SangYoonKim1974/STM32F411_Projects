@@ -4,7 +4,7 @@
 
 <br><br>
 
-<p align="center"> <img src="./../../img/Design_Flow_01.png"> </p>
+<p align="center"> <img src="./../../../img/Design_Flow_01.png"> </p>
 
 <br><br>
 

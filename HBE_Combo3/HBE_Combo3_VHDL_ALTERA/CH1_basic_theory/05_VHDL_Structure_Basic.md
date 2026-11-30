@@ -17,7 +17,7 @@ Library를 통해 VHDL구문의 사용 함수를 정의하고, entity를 통해 
 
 <br><br>
 
-<p align="center"> <img src="./../../img/Verilog_HDL_Structure_01.png"> </p>
+<p align="center"> <img src="./../../../img/Verilog_HDL_Structure_01.png"> </p>
 
 <br><br>
 
@@ -608,7 +608,7 @@ END HB;
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image53.png"> </p>
+<p align="center"> <img src="./../../../img/MUX_if_image53.png"> </p>
 
 <br><br>
 
@@ -789,7 +789,7 @@ sel의 신호 값에 의하여 MUX의 입력단자(a, b, c, d)의 값이 출력 
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image54.png"> </p>
+<p align="center"> <img src="./../../../img/MUX_case_image54.png"> </p>
 
 <br><br>
 
@@ -1104,6 +1104,6 @@ END STRUCTURAL;
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image55.png"> </p>
+<p align="center"> <img src="./../../../img/and_or_image55.png"> </p>
 
 <br><br>

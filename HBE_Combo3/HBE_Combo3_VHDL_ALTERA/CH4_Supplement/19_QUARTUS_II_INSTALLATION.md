@@ -29,9 +29,9 @@ Quartus II는 Web에서 다운로드 받아 무료로 사용할 수 있는 Web E
 
 <br><br>
 
-<p align="center"> <img src="new1.png"> </p>
+<p align="center"> <img src="./../../../img/Quartus_II_installation_new1.png"> </p>
 
-<p align="center"> <img src="new2.png"> </p>
+<p align="center"> <img src="./../../../img/Quartus_II_installation_new2.png"> </p>
 
 <br><br>
 
@@ -41,7 +41,7 @@ Quartus II는 Web에서 다운로드 받아 무료로 사용할 수 있는 Web E
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image207.jpeg"> </p>
+<p align="center"> <img src="./../../../img/Quartus_II_installation_image207.jpeg"> </p>
 
 <br><br>
 
@@ -49,7 +49,7 @@ Quartus II는 Web에서 다운로드 받아 무료로 사용할 수 있는 Web E
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image208.jpeg"> </p>
+<p align="center"> <img src="./../../../img/Quartus_II_installation_image208.jpeg"> </p>
 
 <br><br>
 
@@ -57,7 +57,7 @@ Download Center의 창에서 아래 그림과 같이 Quartus II Web Edition의 S
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image209.jpeg"> </p>
+<p align="center"> <img src="./../../../img/Quartus_II_installation_image209.jpeg"> </p>
 
 <br><br>
 
@@ -66,7 +66,7 @@ Download Center의 창에서 아래 그림과 같이 Quartus II Web Edition의 S
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image210.jpeg"> </p>
+<p align="center"> <img src="./../../../img/Quartus_II_installation_image210.jpeg"> </p>
 
 <br><br>
 
@@ -74,9 +74,9 @@ Account Sign 창에서 등록하거나, 아래의 그림과 같이 Get One Time 
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image211.png"> </p>
+<p align="center"> <img src="./../../../img/Quartus_II_installation_image211.png"> </p>
 
-<p align="center"> <img src="../vhdl-media/image212.png"> </p>
+<p align="center"> <img src="./../../../img/Quartus_II_installation_image212.png"> </p>
 
 <br><br>
 
@@ -89,7 +89,7 @@ Quartus II Web Edition 프로그램은 다음의 순서로 프로그램을 설�
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image213.png"> </p>
+<p align="center"> <img src="./../../../img/Quartus_II_installation_image213.png"> </p>
 
 <br><br>
 
@@ -97,7 +97,7 @@ License Agreement 화면에서 아래 그림과 같이 라이선스를 수락하
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image214.jpeg"> </p>
+<p align="center"> <img src="./../../../img/Quartus_II_installation_image214.jpeg"> </p>
 
 <br><br>
 
@@ -105,7 +105,7 @@ License Agreement 화면에서 아래 그림과 같이 라이선스를 수락하
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image215.jpeg"> </p>
+<p align="center"> <img src="./../../../img/Quartus_II_installation_image215.jpeg"> </p>
 
 <br><br>
 
@@ -113,7 +113,7 @@ License Agreement 화면에서 아래 그림과 같이 라이선스를 수락하
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image216.jpeg"> </p>
+<p align="center"> <img src="./../../../img/Quartus_II_installation_image216.jpeg"> </p>
 
 <br><br>
 
@@ -121,7 +121,7 @@ License Agreement 화면에서 아래 그림과 같이 라이선스를 수락하
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image217.jpeg"> </p>
+<p align="center"> <img src="./../../../img/Quartus_II_installation_image217.jpeg"> </p>
 
 <br><br>
 
@@ -129,7 +129,7 @@ License Agreement 화면에서 아래 그림과 같이 라이선스를 수락하
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image218.jpeg"> </p>
+<p align="center"> <img src="./../../../img/Quartus_II_installation_image218.jpeg"> </p>
 
 <br><br>
 
@@ -137,7 +137,7 @@ License Agreement 화면에서 아래 그림과 같이 라이선스를 수락하
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image219.jpeg"> </p>
+<p align="center"> <img src="./../../../img/Quartus_II_installation_image219.jpeg"> </p>
 
 <br><br>
 
@@ -145,7 +145,7 @@ License Agreement 화면에서 아래 그림과 같이 라이선스를 수락하
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image220.png"> </p>
+<p align="center"> <img src="./../../../img/Quartus_II_installation_image220.png"> </p>
 
 <br><br>
 
@@ -153,7 +153,7 @@ License Agreement 화면에서 아래 그림과 같이 라이선스를 수락하
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image221.jpeg"> </p>
+<p align="center"> <img src="./../../../img/Quartus_II_installation_image221.jpeg"> </p>
 
 <br><br>
 
@@ -167,7 +167,7 @@ Quartus II Web Edition은 무료로 사용할 수 있는 소프트웨어이지�
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image222.jpeg"> </p>
+<p align="center"> <img src="./../../../img/Quartus_II_installation_image222.jpeg"> </p>
 
 <br><br>
 
@@ -175,7 +175,7 @@ Quartus II Web Edition은 무료로 사용할 수 있는 소프트웨어이지�
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image223.jpeg"> </p>
+<p align="center"> <img src="./../../../img/Quartus_II_installation_image223.jpeg"> </p>
 
 <br><br>
 
@@ -183,7 +183,7 @@ Quartus II Web Edition은 무료로 사용할 수 있는 소프트웨어이지�
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image224.jpeg"> </p>
+<p align="center"> <img src="./../../../img/Quartus_II_installation_image224.jpeg"> </p>
 
 <br><br>
 
@@ -193,7 +193,7 @@ Altera의 홈페이지에 ID가 등록이 되어 있지 않았다면 아래 그�
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image225.jpeg"> </p>
+<p align="center"> <img src="./../../../img/Quartus_II_installation_image225.jpeg"> </p>
 
 <br><br>
 
@@ -201,7 +201,7 @@ Registration Field를 채운다. 여기에서 Email Address는 중요하다. Alt
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image226.png"> </p>
+<p align="center"> <img src="./../../../img/Quartus_II_installation_image226.png"> </p>
 
 <br><br>
 
@@ -209,7 +209,7 @@ Registration Field를 채운다. 여기에서 Email Address는 중요하다. Alt
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image227.png"> </p>
+<p align="center"> <img src="./../../../img/Quartus_II_installation_image227.png"> </p>
 
 <br><br>
 
@@ -217,11 +217,11 @@ NIC 넘버는 다음 그림과 같이 Quartus II 프로그램을 실행시켜서
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image228.png"> </p>
+<p align="center"> <img src="./../../../img/Quartus_II_installation_image228.png"> </p>
 
-<p align="center"> <img src="../vhdl-media/image229.jpeg"> </p>
+<p align="center"> <img src="./../../../img/Quartus_II_installation_image229.jpeg"> </p>
 
-<p align="center"> <img src="../vhdl-media/image230.png"> </p>
+<p align="center"> <img src="./../../../img/Quartus_II_installation_image230.png"> </p>
 
 <br><br>
 
@@ -230,9 +230,9 @@ Quartus II Web Edition Licensing Survey를 작성하고 Finish 버튼을 누르�
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image231.png"> </p>
+<p align="center"> <img src="./../../../img/Quartus_II_installation_image231.png"> </p>
 
-<p align="center"> <img src="../vhdl-media/image232.png"> </p>
+<p align="center"> <img src="./../../../img/Quartus_II_installation_image232.png"> </p>
 
 <br><br>
 
@@ -240,7 +240,7 @@ Quartus II Web Edition Licensing Survey를 작성하고 Finish 버튼을 누르�
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image233.jpeg"> </p>
+<p align="center"> <img src="./../../../img/Quartus_II_installation_image233.jpeg"> </p>
 
 <br><br>
 
@@ -248,13 +248,13 @@ Quartus II Web Edition Licensing Survey를 작성하고 Finish 버튼을 누르�
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image234.png"> </p>
+<p align="center"> <img src="./../../../img/Quartus_II_installation_image234.png"> </p>
 
 <br><br>
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image235.png"> </p>
+<p align="center"> <img src="./../../../img/Quartus_II_installation_image235.png"> </p>
 
 <br><br>
 
@@ -262,7 +262,7 @@ License의 등록이 끝나면 아래 그림과 같이 Current License의 Licens
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image236.jpeg"> </p>
+<p align="center"> <img src="./../../../img/Quartus_II_installation_image236.jpeg"> </p>
 
 <br><br>
 

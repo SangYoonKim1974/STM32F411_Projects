@@ -1,4 +1,4 @@
-# 20. HBE-Combo III Altera 핀 맵
+# 21. HBE-Combo III Altera 핀 맵
 
 4장 「21. HBE-COMBO III 핀 맵」
 

@@ -14,7 +14,7 @@ ModelSim-Altera Web Edition 소프트웨어는 Mentor사의 홈페이지가 아�
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image237.jpeg"> </p>
+<p align="center"> <img src="./../../../img/modelsim_altera_web_installation_image237.jpeg"> </p>
 
 <br><br>
 
@@ -22,7 +22,7 @@ ModelSim-Altera Web Edition 소프트웨어는 Mentor사의 홈페이지가 아�
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image238.jpeg"> </p>
+<p align="center"> <img src="./../../../img/modelsim_altera_web_installation_image238.jpeg"> </p>
 
 <br><br>
 
@@ -30,7 +30,7 @@ ModelSim-Altera Web Edition 소프트웨어는 Mentor사의 홈페이지가 아�
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image239.jpeg"> </p>
+<p align="center"> <img src="./../../../img/modelsim_altera_web_installation_image239.jpeg"> </p>
 
 <br><br>
 
@@ -38,7 +38,7 @@ ModelSim-Altera Web Edition 소프트웨어는 Mentor사의 홈페이지가 아�
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image240.jpeg"> </p>
+<p align="center"> <img src="./../../../img/modelsim_altera_web_installation_image240.jpeg"> </p>
 
 <br><br>
 
@@ -46,9 +46,9 @@ ModelSim-Altera Web Edition 소프트웨어는 Mentor사의 홈페이지가 아�
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image241.png"> </p>
+<p align="center"> <img src="./../../../img/modelsim_altera_web_installation_image241.png"> </p>
 
-<p align="center"> <img src="../vhdl-media/image241-2.png"> </p>
+<p align="center"> <img src="./../../../img/modelsim_altera_web_installation_image241-2.png"> </p>
 
 <br><br>
 
@@ -62,7 +62,7 @@ ModelSim-Altera Web Edition 소프트웨어는 Mentor사의 홈페이지가 아�
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image242.png"> </p>
+<p align="center"> <img src="./../../../img/modelsim_altera_web_installation_image242.png"> </p>
 
 <br><br>
 
@@ -70,7 +70,7 @@ ModelSim-Altera Web Edition 소프트웨어는 Mentor사의 홈페이지가 아�
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image243.jpeg"> </p>
+<p align="center"> <img src="./../../../img/modelsim_altera_web_installation_image243.jpeg"> </p>
 
 <br><br>
 
@@ -78,7 +78,7 @@ ModelSim-Altera Web Edition 소프트웨어는 Mentor사의 홈페이지가 아�
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image244.jpeg"> </p>
+<p align="center"> <img src="./../../../img/modelsim_altera_web_installation_image244.jpeg"> </p>
 
 <br><br>
 
@@ -86,7 +86,7 @@ ModelSim-Altera Web Edition 소프트웨어는 Mentor사의 홈페이지가 아�
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image245.jpeg"> </p>
+<p align="center"> <img src="./../../../img/modelsim_altera_web_installation_image245.jpeg"> </p>
 
 <br><br>
 
@@ -94,7 +94,7 @@ ModelSim-Altera Web Edition 소프트웨어는 Mentor사의 홈페이지가 아�
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image246.jpeg"> </p>
+<p align="center"> <img src="./../../../img/modelsim_altera_web_installation_image246.jpeg"> </p>
 
 <br><br>
 
@@ -103,7 +103,7 @@ ModelSim-Altera Web Edition 소프트웨어는 Mentor사의 홈페이지가 아�
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image247.png"> </p>
+<p align="center"> <img src="./../../../img/modelsim_altera_web_installation_image247.png"> </p>
 
 <br><br>
 
@@ -111,7 +111,7 @@ ModelSim-Altera Web Edition 소프트웨어는 Mentor사의 홈페이지가 아�
 
 <br><br>
 
-<p align="center"> <img src="../vhdl-media/image248.jpeg"> </p>
+<p align="center"> <img src="./../../../img/modelsim_altera_web_installation_image248.jpeg"> </p>
 
 <br><br>
 

@@ -345,7 +345,7 @@ END HB;
 
 <br><br>
 
-<p align="center"> <img src="../../../../img/character_LCD_control_image195.png"> </p>
+<p align="center"> <img src="./../../../img/character_LCD_control_image195.png"> </p>
 
 <br><br>
 

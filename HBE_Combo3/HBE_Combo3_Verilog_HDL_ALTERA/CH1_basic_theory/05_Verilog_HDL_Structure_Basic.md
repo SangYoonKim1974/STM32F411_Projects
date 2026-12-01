@@ -28,7 +28,7 @@ Verilog HDL의 구문은 논리 합성용과 시뮬레이션용, Library용 구�
 
 <br><br>
 
-<p align="center"> <img src="../img/002.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Verilog_HDL_Structure_Basic_002.png"> </p>
 
 <br><br>
 

@@ -46,7 +46,7 @@ Quartus II 프로그램을 이용하여 로직을 설계하기 위해서는 먼�
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image11.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Getting_Started_image11.png"> </p>
 
 <br><br>
 
@@ -54,7 +54,7 @@ Quartus II 프로그램을 이용하여 로직을 설계하기 위해서는 먼�
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image12.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Getting_Started_image12.png"> </p>
 
 <br><br>
 
@@ -66,7 +66,7 @@ Quartus II 프로그램을 이용하여 로직을 설계하기 위해서는 먼�
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image13.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Getting_Started_image13.png"> </p>
 
 <br><br>
 
@@ -74,7 +74,7 @@ Quartus II 프로그램을 이용하여 로직을 설계하기 위해서는 먼�
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image14.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Getting_Started_image14.png"> </p>
 
 <br><br>
 
@@ -84,7 +84,7 @@ Quartus II 프로그램을 이용하여 로직을 설계하기 위해서는 먼�
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image15.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Getting_Started_image15.png"> </p>
 
 <br><br>
 
@@ -93,7 +93,7 @@ Quartus II 프로그램을 이용하여 로직을 설계하기 위해서는 먼�
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image16.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Getting_Started_image16.png"> </p>
 
 <br><br>
 
@@ -101,7 +101,7 @@ Quartus II 프로그램을 이용하여 로직을 설계하기 위해서는 먼�
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image17.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Getting_Started_image17.png"> </p>
 
 <br><br>
 
@@ -121,7 +121,7 @@ Quartus II 프로그램을 이용하여 로직을 설계하기 위해서는 먼�
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image18.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Getting_Started_image18.png"> </p>
 
 <br><br>
 
@@ -129,7 +129,7 @@ Quartus II 프로그램을 이용하여 로직을 설계하기 위해서는 먼�
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image19.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Getting_Started_image19.png"> </p>
 
 <br><br>
 
@@ -164,7 +164,7 @@ endmodule
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image20.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Getting_Started_image20.png"> </p>
 
 <br><br>
 
@@ -172,7 +172,7 @@ endmodule
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image21.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Getting_Started_image21.png"> </p>
 
 <br><br>
 
@@ -184,13 +184,13 @@ Assignment는 프로젝트의 타겟이 되는 FPGA 디바이스와 설계된 �
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image22.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Getting_Started_image22.png"> </p>
 
 <br><br>
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image23.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Getting_Started_image23.png"> </p>
 
 <br><br>
 
@@ -198,7 +198,7 @@ Assignment는 프로젝트의 타겟이 되는 FPGA 디바이스와 설계된 �
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image24.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Getting_Started_image24.png"> </p>
 
 <br><br>
 
@@ -216,7 +216,7 @@ Assignment는 프로젝트의 타겟이 되는 FPGA 디바이스와 설계된 �
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image25.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Getting_Started_image25.png"> </p>
 
 <br><br>
 
@@ -230,7 +230,7 @@ Assignment는 프로젝트의 타겟이 되는 FPGA 디바이스와 설계된 �
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image26.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Getting_Started_image26.png"> </p>
 
 <br><br>
 
@@ -238,7 +238,7 @@ Setting 창에서 왼쪽 Category에서 Device를 선택하면 오른 쪽 설정
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image27.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Getting_Started_image27.png"> </p>
 
 <br><br>
 
@@ -246,7 +246,7 @@ Setting 창에서 왼쪽 Category에서 Device를 선택하면 오른 쪽 설정
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image28.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Getting_Started_image28.png"> </p>
 
 <br><br>
 
@@ -260,13 +260,13 @@ Setting 창에서 왼쪽 Category에서 Device를 선택하면 오른 쪽 설정
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image29.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Getting_Started_image29.png"> </p>
 
 <br><br>
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image30.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Getting_Started_image30.png"> </p>
 
 <br><br>
 
@@ -334,7 +334,7 @@ ModelSim 소프트웨어를 실행시킨다.
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image31.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Getting_Started_image31.png"> </p>
 
 <br><br>
 
@@ -342,7 +342,7 @@ ModelSim 소프트웨어에서 시뮬레이션을 하기 위해서, 아래 그�
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image32.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Getting_Started_image32.png"> </p>
 
 <br><br>
 
@@ -350,7 +350,7 @@ Create Project 창에서 아래 그림과 같이 Project Name과 작업 폴더�
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image33.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Getting_Started_image33.png"> </p>
 
 <br><br>
 
@@ -358,25 +358,25 @@ Add items to the Project 창에서 아래 그림과 같이 프로젝트에 포�
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image34.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Getting_Started_image34.png"> </p>
 
 <br><br>
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image35.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Getting_Started_image35.png"> </p>
 
 <br><br>
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image36.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Getting_Started_image36.png"> </p>
 
 <br><br>
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image37.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Getting_Started_image37.png"> </p>
 
 <br><br>
 
@@ -384,7 +384,7 @@ Add items to the Project 창에서 아래 그림과 같이 프로젝트에 포�
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image38.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Getting_Started_image38.png"> </p>
 
 <br><br>
 
@@ -392,7 +392,7 @@ Add items to the Project 창에서 아래 그림과 같이 프로젝트에 포�
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image39.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Getting_Started_image39.png"> </p>
 
 <br><br>
 
@@ -400,7 +400,7 @@ Add items to the Project 창에서 아래 그림과 같이 프로젝트에 포�
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image40.jpeg"> </p>
+<p align="center"> <img src="./../../../img/verilog/Getting_Started_image40.jpeg"> </p>
 
 <br><br>
 
@@ -408,7 +408,7 @@ Add items to the Project 창에서 아래 그림과 같이 프로젝트에 포�
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image41.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Getting_Started_image41.png"> </p>
 
 <br><br>
 
@@ -416,13 +416,13 @@ Add items to the Project 창에서 아래 그림과 같이 프로젝트에 포�
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image42.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Getting_Started_image42.png"> </p>
 
 <br><br>
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image43.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Getting_Started_image43.png"> </p>
 
 <br><br>
 
@@ -430,7 +430,7 @@ Add items to the Project 창에서 아래 그림과 같이 프로젝트에 포�
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image44.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Getting_Started_image44.png"> </p>
 
 <br><br>
 
@@ -438,7 +438,7 @@ Add items to the Project 창에서 아래 그림과 같이 프로젝트에 포�
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image45.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Getting_Started_image45.png"> </p>
 
 <br><br>
 
@@ -446,7 +446,7 @@ Add items to the Project 창에서 아래 그림과 같이 프로젝트에 포�
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image46.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Getting_Started_image46.png"> </p>
 
 <br><br>
 
@@ -454,7 +454,7 @@ Add items to the Project 창에서 아래 그림과 같이 프로젝트에 포�
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image47.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Getting_Started_image47.png"> </p>
 
 <br><br>
 
@@ -469,7 +469,7 @@ Add items to the Project 창에서 아래 그림과 같이 프로젝트에 포�
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image48.jpeg"> </p>
+<p align="center"> <img src="./../../../img/verilog/Getting_Started_image48.jpeg"> </p>
 
 <br><br>
 
@@ -478,7 +478,7 @@ Add items to the Project 창에서 아래 그림과 같이 프로젝트에 포�
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image49.jpeg"> </p>
+<p align="center"> <img src="./../../../img/verilog/Getting_Started_image49.jpeg"> </p>
 
 <br><br>
 
@@ -486,7 +486,7 @@ Add items to the Project 창에서 아래 그림과 같이 프로젝트에 포�
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image50.jpeg"> </p>
+<p align="center"> <img src="./../../../img/verilog/Getting_Started_image50.jpeg"> </p>
 
 <br><br>
 
@@ -498,7 +498,7 @@ Quartus II 소프트웨어에서 아래 그림과 같이 Tools > Programmer 메�
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image51.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Getting_Started_image51.png"> </p>
 
 <br><br>
 
@@ -506,13 +506,13 @@ Quartus II 소프트웨어에서 아래 그림과 같이 Tools > Programmer 메�
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image52.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Getting_Started_image52.png"> </p>
 
 <br><br>
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image53.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Getting_Started_image53.png"> </p>
 
 <br><br>
 
@@ -520,7 +520,7 @@ Quartus II 소프트웨어에서 아래 그림과 같이 Tools > Programmer 메�
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image54.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Getting_Started_image54.png"> </p>
 
 <br><br>
 

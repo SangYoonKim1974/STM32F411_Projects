@@ -10,7 +10,7 @@ UART(Universal Asynchronous Receiver and Transmitter)는 비동기 통신의 스
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image205-1.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/RS_232_control_image205-1.png"> </p>
 
 <br><br>
 
@@ -407,7 +407,7 @@ endmodule
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image206-1.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/RS_232_control_image206-1.png"> </p>
 
 <br><br>
 

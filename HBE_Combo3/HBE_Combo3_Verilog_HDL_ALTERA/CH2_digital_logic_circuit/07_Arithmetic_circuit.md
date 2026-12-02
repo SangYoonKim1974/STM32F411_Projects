@@ -132,7 +132,7 @@ X         1 0 1 ₂
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image83.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Arithmetric_circuit_image83.png"> </p>
 
 <br><br>
 
@@ -202,7 +202,7 @@ endmodule
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image84.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Arithmetric_circuit_image84.png"> </p>
 
 <br><br>
 
@@ -254,7 +254,7 @@ endmodule
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image85.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Arithmetric_circuit_image85.png"> </p>
 
 <br><br>
 
@@ -339,7 +339,7 @@ endmodule
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image87.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Arithmetric_circuit_image87.png"> </p>
 
 <br><br>
 
@@ -406,7 +406,7 @@ endmodule
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image88.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Arithmetric_circuit_image88.png"> </p>
 
 <br><br>
 
@@ -442,7 +442,7 @@ ALU(Arithmetic Logic Unit)는 데이터간의 수학적, 논리적 연산을 수
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image89-1.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Arithmetric_circuit_image89-1.png"> </p>
 
 <br><br>
 

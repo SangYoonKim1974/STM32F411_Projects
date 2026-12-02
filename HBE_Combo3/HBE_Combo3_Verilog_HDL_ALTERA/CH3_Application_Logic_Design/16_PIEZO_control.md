@@ -100,7 +100,7 @@ endmodule
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image176.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/PIEZO_control_image176.png"> </p>
 
 <br><br>
 

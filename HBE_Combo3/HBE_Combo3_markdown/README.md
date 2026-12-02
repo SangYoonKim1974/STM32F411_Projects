@@ -28,6 +28,6 @@
    * [03-21_SD_Connector.md](03-21_SD_Connector.md)
    * [03-22_확장_포트.md](03-22_Expansion_Port.md)
    * [03-23_AMBA_Connector.md](03-23_AMBA_Connector.md)
-* [04_설계S_W_기본사용법.md](04_설계S_W_기본사용법.md)
-* [05_부록.md](05_부록.md)
+* [04_설계S_W_기본사용법.md](04_basic_usage_of_design_Software.md)
+* [05_부록.md](05_supplement.md)
 

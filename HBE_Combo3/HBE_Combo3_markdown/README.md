@@ -23,7 +23,7 @@
    * [03-16_UART.md](03-16_UART.md)
    * [03-17_USB_Serial_포트.md](03-17_USB_Serial_Port.md)
    * [03-18_VGA.md](03-18_VGA.md)
-   * [03-19_PS2_포트_사용하기.md](03-19_PS2_포트_사용하기.md)
+   * [03-19_PS2_포트_사용하기.md](03-19_PS2_Port_Using.md)
    * [03-20_Sensor.md](03-20_Sensor.md)
    * [03-21_SD_Connector.md](03-21_SD_Connector.md)
    * [03-22_확장_포트.md](03-22_확장_포트.md)

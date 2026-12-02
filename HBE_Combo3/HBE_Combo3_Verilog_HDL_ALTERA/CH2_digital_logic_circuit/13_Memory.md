@@ -10,7 +10,7 @@
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image156.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Memory_image156.png"> </p>
 
 <br><br>
 
@@ -95,7 +95,7 @@ HBE-Combo III 장비에 구성되어 있는 SRAM은 Address 비트가 18비트�
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image157.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Memory_image157.png"> </p>
 
 <br><br>
 
@@ -121,7 +121,7 @@ SRAM을 제어할 때에는 SRAM에 데이터를 쓸 것인지 또는 읽을 것
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image158.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Memory_image158.png"> </p>
 
 <br><br>
 
@@ -129,7 +129,7 @@ SRAM을 제어할 때에는 SRAM에 데이터를 쓸 것인지 또는 읽을 것
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image159.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Memory_image159.png"> </p>
 
 <br><br>
 

@@ -26,9 +26,9 @@ Quartus II는 Web에서 다운로드 받아 무료로 사용할 수 있는 Web E
 
 <br><br>
 
-<p align="center"> <img src="new1.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Quartus_II_Installation_new1.png"> </p>
 
-<p align="center"> <img src="new2.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Quartus_II_Installation_new2.png"> </p>
 
 <br><br>
 
@@ -38,7 +38,7 @@ Quartus II는 Web에서 다운로드 받아 무료로 사용할 수 있는 Web E
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image180.jpeg"> </p>
+<p align="center"> <img src="./../../../img/verilog/Quartus_II_Installation_image180.jpeg"> </p>
 
 <br><br>
 
@@ -46,7 +46,7 @@ Quartus II는 Web에서 다운로드 받아 무료로 사용할 수 있는 Web E
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image181.jpeg"> </p>
+<p align="center"> <img src="./../../../img/verilog/Quartus_II_Installation_image181.jpeg"> </p>
 
 <br><br>
 
@@ -54,7 +54,7 @@ Download Center의 창에서 아래 그림과 같이 Quartus II Web Edition의 S
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image182.jpeg"> </p>
+<p align="center"> <img src="./../../../img/verilog/Quartus_II_Installation_image182.jpeg"> </p>
 
 <br><br>
 
@@ -62,7 +62,7 @@ Download Center의 창에서 아래 그림과 같이 Quartus II Web Edition의 S
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image183.jpeg"> </p>
+<p align="center"> <img src="./../../../img/verilog/Quartus_II_Installation_image183.jpeg"> </p>
 
 <br><br>
 
@@ -70,9 +70,9 @@ Account Sign 창에서 등록하거나, 아래의 그림과 같이 Get One Time 
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image184.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Quartus_II_Installation_image184.png"> </p>
 
-<p align="center"> <img src="../verilog-media/image185.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Quartus_II_Installation_image185.png"> </p>
 
 <br><br>
 
@@ -83,7 +83,7 @@ Quartus II Web Edition 프로그램은 다음의 순서로 프로그램을 설�
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image186.jpeg"> </p>
+<p align="center"> <img src="./../../../img/verilog/Quartus_II_Installation_image186.jpeg"> </p>
 
 <br><br>
 
@@ -91,7 +91,7 @@ License Agreement 화면에서 아래 그림과 같이 라이선스를 수락하
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image187.jpeg"> </p>
+<p align="center"> <img src="./../../../img/verilog/Quartus_II_Installation_image187.jpeg"> </p>
 
 <br><br>
 
@@ -99,7 +99,7 @@ License Agreement 화면에서 아래 그림과 같이 라이선스를 수락하
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image188.jpeg"> </p>
+<p align="center"> <img src="./../../../img/verilog/Quartus_II_Installation_image188.jpeg"> </p>
 
 <br><br>
 
@@ -107,7 +107,7 @@ License Agreement 화면에서 아래 그림과 같이 라이선스를 수락하
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image189.jpeg"> </p>
+<p align="center"> <img src="./../../../img/verilog/Quartus_II_Installation_image189.jpeg"> </p>
 
 <br><br>
 
@@ -115,7 +115,7 @@ License Agreement 화면에서 아래 그림과 같이 라이선스를 수락하
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image190.jpeg"> </p>
+<p align="center"> <img src="./../../../img/verilog/Quartus_II_Installation_image190.jpeg"> </p>
 
 <br><br>
 
@@ -123,7 +123,7 @@ License Agreement 화면에서 아래 그림과 같이 라이선스를 수락하
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image191.jpeg"> </p>
+<p align="center"> <img src="./../../../img/verilog/Quartus_II_Installation_image191.jpeg"> </p>
 
 <br><br>
 
@@ -131,7 +131,7 @@ License Agreement 화면에서 아래 그림과 같이 라이선스를 수락하
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image192.jpeg"> </p>
+<p align="center"> <img src="./../../../img/verilog/Quartus_II_Installation_image192.jpeg"> </p>
 
 <br><br>
 
@@ -139,7 +139,7 @@ License Agreement 화면에서 아래 그림과 같이 라이선스를 수락하
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image193.jpeg"> </p>
+<p align="center"> <img src="./../../../img/verilog/Quartus_II_Installation_image193.jpeg"> </p>
 
 <br><br>
 
@@ -147,7 +147,7 @@ License Agreement 화면에서 아래 그림과 같이 라이선스를 수락하
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image194.jpeg"> </p>
+<p align="center"> <img src="./../../../img/verilog/Quartus_II_Installation_image194.jpeg"> </p>
 
 <br><br>
 
@@ -162,7 +162,7 @@ Quartus II Web Edition은 무료로 사용할 수 있는 소프트웨어이지�
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image180.jpeg"> </p>
+<p align="center"> <img src="./../../../img/verilog/Quartus_II_Installation_image180.jpeg"> </p>
 
 <br><br>
 
@@ -170,7 +170,7 @@ Quartus II Web Edition은 무료로 사용할 수 있는 소프트웨어이지�
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image195.jpeg"> </p>
+<p align="center"> <img src="./../../../img/verilog/Quartus_II_Installation_image195.jpeg"> </p>
 
 <br><br>
 
@@ -178,7 +178,7 @@ Quartus II Web Edition은 무료로 사용할 수 있는 소프트웨어이지�
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image196.jpeg"> </p>
+<p align="center"> <img src="./../../../img/verilog/Quartus_II_Installation_image196.jpeg"> </p>
 
 <br><br>
 
@@ -186,7 +186,7 @@ Quartus II Web Edition은 무료로 사용할 수 있는 소프트웨어이지�
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image197.jpeg"> </p>
+<p align="center"> <img src="./../../../img/verilog/Quartus_II_Installation_image197.jpeg"> </p>
 
 <br><br>
 
@@ -194,7 +194,7 @@ Altera의 홈페이지에 ID가 등록이 되어 있지 않았다면 아래 그�
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image198.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Quartus_II_Installation_image198.png"> </p>
 
 <br><br>
 
@@ -202,7 +202,7 @@ Registration Field를 채운다. 여기에서 Email Address는 중요하다. Alt
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image199.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Quartus_II_Installation_image199.png"> </p>
 
 <br><br>
 
@@ -210,7 +210,7 @@ Registration Field를 채운다. 여기에서 Email Address는 중요하다. Alt
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image200.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Quartus_II_Installation_image200.png"> </p>
 
 <br><br>
 
@@ -218,13 +218,13 @@ NIC 넘버는 다음 그림과 같이 Quartus II 프로그램을 실행시켜서
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image201.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Quartus_II_Installation_image201.png"> </p>
 
 <br><br>
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image202.jpeg"> </p>
+<p align="center"> <img src="./../../../img/verilog/Quartus_II_Installation_image202.jpeg"> </p>
 
 <br><br>
 
@@ -232,13 +232,13 @@ Quartus II Web Edition Licensing Survey를 작성하고 Finish 버튼을 누르�
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image203.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Quartus_II_Installation_image203.png"> </p>
 
 <br><br>
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image204.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Quartus_II_Installation_image204.png"> </p>
 
 <br><br>
 
@@ -246,7 +246,7 @@ Quartus II Web Edition Licensing Survey를 작성하고 Finish 버튼을 누르�
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image205.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Quartus_II_Installation_image205.png"> </p>
 
 <br><br>
 
@@ -254,13 +254,13 @@ Quartus II Web Edition Licensing Survey를 작성하고 Finish 버튼을 누르�
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image206.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Quartus_II_Installation_image206.png"> </p>
 
 <br><br>
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image207.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Quartus_II_Installation_image207.png"> </p>
 
 <br><br>
 
@@ -270,7 +270,7 @@ License의 등록이 끝나면 아래 그림과 같이 Current License의 Licens
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image208.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Quartus_II_Installation_image208.png"> </p>
 
 <br><br>
 

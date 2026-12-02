@@ -26,7 +26,7 @@
    * [03-19_PS2_포트_사용하기.md](03-19_PS2_Port_Using.md)
    * [03-20_Sensor.md](03-20_Sensor.md)
    * [03-21_SD_Connector.md](03-21_SD_Connector.md)
-   * [03-22_확장_포트.md](03-22_확장_포트.md)
+   * [03-22_확장_포트.md](03-22_Expansion_Port.md)
    * [03-23_AMBA_Connector.md](03-23_AMBA_Connector.md)
 * [04_설계S_W_기본사용법.md](04_설계S_W_기본사용법.md)
 * [05_부록.md](05_부록.md)

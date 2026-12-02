@@ -99,7 +99,7 @@ endmodule
 
 <br><br>
 
-<p align="center"> <img src="./../../../img/Combinational_logic_circuit_image89.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Combinational_logic_circuit_image89.png"> </p>
 
 <br><br>
 
@@ -230,7 +230,7 @@ endmodule
 
 <br><br>
 
-<p align="center"> <img src="./../../../img/Combinational_logic_circuit_image90.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Combinational_logic_circuit_image90.png"> </p>
 
 <br><br>
 
@@ -268,7 +268,7 @@ HBE-Combo III 장비에 다운로딩 하고, 위의 진리표와 같이 결과�
 <table>
   <tr>
     <td style="vertical-align:middle; padding:0 16px 0 0;">
-      <img src="./../../../img/Combinational_logic_circuit_image91.png" width="300" alt="7-Segment">
+      <img src="./../../../img/verilog/Combinational_logic_circuit_image91.png" width="300" alt="7-Segment">
     </td>
     <td>
   
@@ -303,7 +303,7 @@ HBE-Combo III 장비에 다운로딩 하고, 위의 진리표와 같이 결과�
 
 </div>
     
-![](./../../../img/Combinational_logic_circuit_image92.png)
+![](./../../../img/verilog/Combinational_logic_circuit_image92.png)
 
 이 7-Segment 디코더는 Verilog HDL을 이용하여 아래와 같이 설계할 수 있다.
 
@@ -375,7 +375,7 @@ endmodule
 
 <br><br>
 
-<p align="center"> <img src="./../../../img/Combinational_logic_circuit_image93.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Combinational_logic_circuit_image93.png"> </p>
 
 <br><br>
 
@@ -410,7 +410,7 @@ N개의 입력 데이터 중 하나를 선택하고, 선택된 자료를 하나�
 
 <br><br>
 
-<p align="center"> <img src="./../../../img/Combinational_logic_circuit_image94.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Combinational_logic_circuit_image94.png"> </p>
 
 <br><br>
 
@@ -490,7 +490,7 @@ endmodule
 
 <br><br>
 
-<p align="center"> <img src="./../../../img/Combinational_logic_circuit_image95.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Combinational_logic_circuit_image95.png"> </p>
 
 <br><br>
 
@@ -517,7 +517,7 @@ HBE-Combo III 장비에 다운로딩 하고, BUS Switch에 변화를 주었을 �
 
 <br><br>
 
-<p align="center"> <img src="./../../../img/Combinational_logic_circuit_image96.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Combinational_logic_circuit_image96.png"> </p>
 
 <br><br>
 
@@ -617,7 +617,7 @@ endmodule
 
 <br><br>
 
-<p align="center"> <img src="./../../../img/Combinational_logic_circuit_image97.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Combinational_logic_circuit_image97.png"> </p>
 
 <br><br>
 
@@ -743,7 +743,7 @@ endmodule
 
 <br><br>
 
-<p align="center"> <img src="./../../../img/Combinational_logic_circuit_image98.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Combinational_logic_circuit_image98.png"> </p>
 
 <br><br>
 
@@ -776,7 +776,7 @@ HBE-Combo III 장비에 다운로딩 하고, BUS Switch에 변화를 주었을 �
 
 <br><br>
 
-<p align="center"> <img src="./../../../img/Combinational_logic_circuit_image99.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Combinational_logic_circuit_image99.png"> </p>
 
 <br><br>
 
@@ -876,7 +876,7 @@ A 와 B 의 값을 비교하였을 때의 결과가 아래의 시뮬레이션 �
 
 <br><br>
 
-<p align="center"> <img src="./../../../img/Combinational_logic_circuit_image100.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Combinational_logic_circuit_image100.png"> </p>
 
 <br><br>
 
@@ -911,7 +911,7 @@ HBE-Combo III 장비에 다운로딩 하고, BUS Switch에 변화를 주었을 �
 
 <br><br>
 
-<p align="center"> <img src="./../../../img/Combinational_logic_circuit_image101.png"> </p>
+<p align="center"> <img src="./../../../verilog/img/Combinational_logic_circuit_image101.png"> </p>
 
 <br><br>
 
@@ -1004,7 +1004,7 @@ endmodule
 
 <br><br>
 
-<p align="center"> <img src="./../../../img/Combinational_logic_circuit_image102.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Combinational_logic_circuit_image102.png"> </p>
 
 <br><br>
 

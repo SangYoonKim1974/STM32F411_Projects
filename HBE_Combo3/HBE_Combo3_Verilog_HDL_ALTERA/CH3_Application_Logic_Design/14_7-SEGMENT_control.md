@@ -6,7 +6,7 @@
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image160.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/7_segment_control_image160.png"> </p>
 
 <br><br>
 
@@ -15,7 +15,7 @@
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image161.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/7_segment_control_image161.png"> </p>
 
 <br><br>
 
@@ -50,7 +50,7 @@ HBE-Combo III에는 7-Segment가 1개로 된 것과 8개가 Array로 연결되�
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image162-0.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/7_segment_control_image162-0.png"> </p>
 
 <br><br>
 
@@ -195,7 +195,7 @@ RESETN의 신호 후에 첫 번째 클럭이 발생하였을 때, SEG_COM의 값
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image174.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/7_segment_control_image174.png"> </p>
 
 <br><br>
 

@@ -10,9 +10,9 @@
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image128.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Counter_image128.png"> </p>
 
-<p align="center"> <img src="../verilog-media/image129.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Counter_image129.png"> </p>
 
 <br><br>
 
@@ -38,7 +38,7 @@ HBE-Combo III 장비를 이용한 실험에서는 클럭의 주기가 매우 느
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image130.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Counter_image130.png"> </p>
 
 <br><br>
 
@@ -50,7 +50,7 @@ HBE-Combo III 장비를 이용한 실험에서는 클럭의 주기가 매우 느
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image130-1.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Counter_image130-1.png"> </p>
 
 <br><br>
 
@@ -184,7 +184,7 @@ endmodule
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image136.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Counter_image136.png"> </p>
 
 <br><br>
 
@@ -216,7 +216,7 @@ endmodule
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image137.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Counter_image137.png"> </p>
 
 <br><br>
 
@@ -226,7 +226,7 @@ endmodule
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image138.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Counter_image138.png"> </p>
 
 <br><br>
 
@@ -306,7 +306,7 @@ endmodule
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image139.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Counter_image139.png"> </p>
 
 <br><br>
 

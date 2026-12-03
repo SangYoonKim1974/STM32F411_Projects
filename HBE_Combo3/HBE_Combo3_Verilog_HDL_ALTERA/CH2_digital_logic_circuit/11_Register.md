@@ -14,7 +14,7 @@
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image140.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Register_image140.png"> </p>
 
 <br><br>
 
@@ -91,7 +91,7 @@ endmodule
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image141.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Register_image141.png"> </p>
 
 <br><br>
 
@@ -120,7 +120,7 @@ endmodule
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image142.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Register_image142.png"> </p>
 
 <br><br>
 
@@ -132,7 +132,7 @@ CLRN이 0의 데이터를 갖고 있을 때 모든 레지스터는 초기화가 
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image143.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Register_image143.png"> </p>
 
 <br><br>
 
@@ -203,7 +203,7 @@ endmodule
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image144.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Register_image144.png"> </p>
 
 <br><br>
 
@@ -229,7 +229,7 @@ endmodule
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image145.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Register_image145.png"> </p>
 
 <br><br>
 
@@ -237,7 +237,7 @@ endmodule
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image146.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Register_image146.png"> </p>
 
 <br><br>
 
@@ -305,7 +305,7 @@ endmodule
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image147.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Register_image147.png"> </p>
 
 <br><br>
 
@@ -336,7 +336,7 @@ endmodule
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image148.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Register_image148.png"> </p>
 
 <br><br>
 
@@ -418,7 +418,7 @@ endmodule
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image149.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Register_image149.png"> </p>
 
 <br><br>
 

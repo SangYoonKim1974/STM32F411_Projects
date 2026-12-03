@@ -911,7 +911,7 @@ HBE-Combo III 장비에 다운로딩 하고, BUS Switch에 변화를 주었을 �
 
 <br><br>
 
-<p align="center"> <img src="./../../../verilog/img/Combinational_logic_circuit_image101.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/Combinational_logic_circuit_image101.png"> </p>
 
 <br><br>
 

@@ -14,7 +14,7 @@ Moore Machine은 현재의 상태에 의해 출력이 결정되는 스테이트 
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image150.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/State_Machine_image150.png"> </p>
 
 <br><br>
 
@@ -22,7 +22,7 @@ Moore Machine은 현재의 상태에 의해 출력이 결정되는 스테이트 
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image151.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/State_Machine_image151.png"> </p>
 
 <br><br>
 
@@ -107,7 +107,7 @@ endmodule
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image152.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/State_Machine_image152.png"> </p>
 
 <br><br>
 
@@ -136,7 +136,7 @@ Mealy Machine은 Moore Machine이 State에 의해서 출력이 결정되는 것�
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image153.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/State_Machine_image153.png"> </p>
 
 <br><br>
 
@@ -144,7 +144,7 @@ Mealy Machine은 Moore Machine이 State에 의해서 출력이 결정되는 것�
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image154.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/State_Machine_image154.png"> </p>
 
 <br><br>
 
@@ -224,7 +224,7 @@ endmodule
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image155.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/State_Machine_image155.png"> </p>
 
 <br><br>
 

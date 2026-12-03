@@ -14,7 +14,7 @@ ModelSim-Altera Web Edition 소프트웨어는 Mentor사의 홈페이지가 아�
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image209.jpeg"> </p>
+<p align="center"> <img src="./../../../img/verilog/ModelSim_Altera_Web_Edition_Installation_image209.jpeg"> </p>
 
 <br><br>
 
@@ -22,7 +22,7 @@ ModelSim-Altera Web Edition 소프트웨어는 Mentor사의 홈페이지가 아�
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image210.jpeg"> </p>
+<p align="center"> <img src="./../../../img/verilog/ModelSim_Altera_Web_Edition_Installation_image210.jpeg"> </p>
 
 <br><br>
 
@@ -30,7 +30,7 @@ ModelSim-Altera Web Edition 소프트웨어는 Mentor사의 홈페이지가 아�
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image211.jpeg"> </p>
+<p align="center"> <img src="./../../../img/verilog/ModelSim_Altera_Web_Edition_Installation_image211.jpeg"> </p>
 
 <br><br>
 
@@ -38,7 +38,7 @@ ModelSim-Altera Web Edition 소프트웨어는 Mentor사의 홈페이지가 아�
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image212.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/ModelSim_Altera_Web_Edition_Installation_image212.png"> </p>
 
 <br><br>
 
@@ -46,9 +46,9 @@ ModelSim-Altera Web Edition 소프트웨어는 Mentor사의 홈페이지가 아�
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image212.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/ModelSim_Altera_Web_Edition_Installation_image212.png"> </p>
 
-<p align="center"> <img src="../verilog-media/image213.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/ModelSim_Altera_Web_Edition_Installation_image213.png"> </p>
 
 <br><br>
 
@@ -61,7 +61,7 @@ ModelSim-Altera Web Edition 소프트웨어는 Mentor사의 홈페이지가 아�
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image214.jpeg"> </p>
+<p align="center"> <img src="./../../../img/verilog/ModelSim_Altera_Web_Edition_Installation_image214.jpeg"> </p>
 
 <br><br>
 
@@ -69,7 +69,7 @@ ModelSim-Altera Web Edition 소프트웨어는 Mentor사의 홈페이지가 아�
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image215.jpeg"> </p>
+<p align="center"> <img src="./../../../img/verilog/ModelSim_Altera_Web_Edition_Installation_image215.jpeg"> </p>
 
 <br><br>
 
@@ -77,7 +77,7 @@ ModelSim-Altera Web Edition 소프트웨어는 Mentor사의 홈페이지가 아�
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image216.jpeg"> </p>
+<p align="center"> <img src="./../../../img/verilog/ModelSim_Altera_Web_Edition_Installation_image216.jpeg"> </p>
 
 <br><br>
 
@@ -85,7 +85,7 @@ ModelSim-Altera Web Edition 소프트웨어는 Mentor사의 홈페이지가 아�
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image217.jpeg"> </p>
+<p align="center"> <img src="./../../../img/verilog/ModelSim_Altera_Web_Edition_Installation_image217.jpeg"> </p>
 
 <br><br>
 
@@ -93,7 +93,7 @@ ModelSim-Altera Web Edition 소프트웨어는 Mentor사의 홈페이지가 아�
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image218.jpeg"> </p>
+<p align="center"> <img src="./../../../img/verilog/ModelSim_Altera_Web_Edition_Installation_image218.jpeg"> </p>
 
 <br><br>
 
@@ -102,7 +102,7 @@ ModelSim-Altera Web Edition 소프트웨어는 Mentor사의 홈페이지가 아�
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image219.png"> </p>
+<p align="center"> <img src="./../../../img/verilog/ModelSim_Altera_Web_Edition_Installation_image219.png"> </p>
 
 <br><br>
 
@@ -110,7 +110,7 @@ ModelSim-Altera Web Edition 소프트웨어는 Mentor사의 홈페이지가 아�
 
 <br><br>
 
-<p align="center"> <img src="../verilog-media/image220.jpeg"> </p>
+<p align="center"> <img src="./../../../img/verilog/ModelSim_Altera_Web_Edition_Installation_image220.jpeg"> </p>
 
 <br><br>
 

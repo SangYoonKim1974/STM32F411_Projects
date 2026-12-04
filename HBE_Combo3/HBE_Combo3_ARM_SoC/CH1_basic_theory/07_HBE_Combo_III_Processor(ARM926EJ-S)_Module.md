@@ -1,1 +1,20 @@
+# 7. HBE-Combo III Processor(ARM926EJ-S) Module
+
+> 출처 : 「HBE-Combo III로 배우는 ARM 기반 SoC 설계_OCR」 1장 「7. HBE-Combo III Processor(ARM926EJ-S) Module」 (원본 도서 63~68쪽 · OCR 인식)
+
+## 7.1. 개요
+
+HBE-Combo in를 지원하는 여러가지 Processor 모듈 중 이 교재에서는 ARM926EJ-S 프로세서가 구성되어 있는 ARM Processor 모듈을 사용하여 제어하는 방법을 설명하고 있다.이 ARM926EJ-S 프로세서 모들은 ST에서 생산하는 SpearHead라는 이름의 ARM 프로세서가내장된 디바이스를 사용한다. 이 디바이스는 ARM926EJ-S Core 뿐만 아니라 UART 통신,Memmory Controller, USB Controller등이 내장되어 쉬운 개발 환경을 지원해 준다. 또, AHBBus를 외부로 확장할 수 있도록 구성되어 있기 때문에 AMBA Bus Interface를 통한 다양한 주변 장치를 붙여 제어할 수 있도록 구성되어 있다.
+
+### (1) SPEArHEAD 디 바이스 특징
+
+이 SPEArHEAD 디바이스가 지원해 주는 특징은 아래와 같다.CPUARM926EJ-S RISC 프로세서,초|대 주파수 266MHzMMU 사용을 위한 가상 주소 지원32KB 의 instruction CACHE16KB 의 data CACHE8KB 의 instruction TCM8kB 의 data TCMCoprocessor 인터페이스JTAG, ETM9내부 버스 구조Multilayer 구조인 AMBA 2.0 지원초| 대 주파수 133MHz내장된 DMA 기능을 통한 고속 I/O 지원CLOCK프로그램 가능한 클럭 생성기E.M.I.를 위한 PLLUSB 2.0 을 위한 Low Jitter PLLInterrupt ControllerIRQ FIQ 인터럽트 생성32 개의 표준 인터 럽트 지원16개의 벡터 인터럽트 지원소프트웨어 인터럽트 생성Memory SystemOn Memory외부 로직에서 사용할 수 있는 16KB 의 Single Port SRAM 내장SPI4 개의 Chip Select 지원(ROM, Flash), AHB Slave, 64MB 까지 엑세스 가능，8/16/32 비트 지원Multiport Memory Controller최대 133MHz, AHB Slave, SDRAM 에서 8/16/32 비트 지원, DDR 에서 8 / 16 비트 지원, 4 개의chip Select, 최대 256MB 까지의 Address 라인High Speed ConnectivityUSB 2.0 Host, USB 2.0 Device, Ethernet 10/100Low Speed ConnectivityUART, I2CGPIO6 개의 프로그래밍 가능한 GPIO 지원Real Time Clock32.768kHz 의 클럭 입 력, Real Time Clock-Calendar, 14 자리 (YYYY MM DD hh mm ss)정확도Watchdog TimerRESET 출력 신호를 갖는 프로그래밍 가능한 16bit Watchdog Timerl~10 초까지 프로그래 밍 가능.General Purpose Timer8bit prescaler < 갖는 4 개의 16bit 타이머3.96Hz ~ 66.5MHz 의 주파수 번위
+
+### (2) SPEArHEAD Block Diagram
+
+거PHYUSB2.0니 |HortPHY―[nUSB2.0뻐〕，|ARM926EJ-SUSB2.0HostCUSTOMER I/O*20아eASI cTWgites4 KBSRAM4 KBSHAM4 KBSRAM4KBSRAM十m化PtnSPIMenotytorr1CTRLKM, RMtiCT[[ 99 J|¥ᅵ去〒 글 Ifi 융isssy :년say (g)的ep버니! ju9iu96eueuj ni八I 1，OOT/OT DVIAI :iaujaq；3 (스)692 丄yvn '的T IBIJ9S 아 gsn 'sdqxsn 01 dn :丄yvn (9)eai _ aoiAaa oz asn '的s s_ isoh oz asn :gsn (s)lAIOyd크3 sng〕幻〉化 :IAIOBd33 (t7)人J0UU31서 니seid |euss |olAI9S2 울 :Xjoiu3|八| yse|j (드)zhiai eei 'lAiv^as yaa 伍桓융 oia :/Goiu이八| yaa (z)S-f3926NW :aoiAaa JossdDOJj (■[)Il io k) &芮士 Io끊 佔felo 긍롬石 JOSSSDOJd IAIW.1]IO k)l5탸논 로O눌름 긍끊 佔변0 긍롬은 JOSS93OJJ극|5융抑 Mk)lA往 m oq山o〕-]ai_|유士 름5 JOSSaoOJd NW Z'LIII O9IA1OD-39H
+
+## 7.3. Memory MAP
+
+ARM Processor 모듈에서 사용하는 SPEArHEAD 디바이스는 아래 표에서 나타내는Address 번지를 이용해서 주변장치를 제어할 수있다.Start AddressEnd AddressPeripheralNotes0x0000 00000x03FF FFFFSerial Memory64MB(on reset after th remap)0x0400 0000OxOFFF FFFFDRAM256MB0x1000 00000x1000 07FFUSB Device0x1000 08000x1000 7FFFUSB Device FIFO0x1000 80000x1000 8FFFUSB Device Plug Detect0x1000 90000x1000 9FFFUSB Host 1 EHCI0x1000 A0000x1000 AFFFUSB Host 1 OHCI0x1000 B0000x1000 BFFFVectored Interrupt CTRL0x1000 cooo0x1000 CFFFDRAM CTRL(MPMC)0x1000 D0000x1000 DFFFUSB Host 2 EHCI0x1000 E0000x1000 EFFFUSB Host 2 OHCI0x1000 F0000x1000 F3FFSerial Memory CTRL0x1000 F400OxllFF FFFFDefault Slave0x1200 00000x1200 OFFFAPB Control Status Register0x1200 10000x1200 1FFFGPTO and GPT10x1200 20000x1200 2FFFGPT2 and GPT30x1200 30000x1200 3FFFGeneral Configuration Registers0x1200 40000x1200 4FFFWdT0x1200 50000x1200 5FFFRTC0x1200 60000x1200 6FFFGPIO 0 -> GPIO50x1200 70000x1200 7FFFI2C0x1200 80000x1200 8FFFUART 10x1200 90000x1200 9FFFUART20x1200 A0000x1200 AFFFUART 30x1200 B0000x1200 BFFFADC0x1200 COOO0x1200 CFFFgDMAl0x1200 D0000x1200 DFFFgDMA20x1200 E0000x1200 FFFFDefault Slave0x1210 00000xl2FF FFFFDefault Slave0x1300 00000x1300 03FFeASIC™ Programmable Interface0x1300 0400Oxl3FF FFFFDefault Slave0x1400 00000x15FF FFFFEthernet MAC0x1600 00000xl9FF FFFFSerial Memory64MB(on reset after th remap)OxlAOO 0000OxlFFF FFFFDefault Slave0x2000 00000x7FFF FFFFeASIC™ AHB SUBSYSTEM위의 Address 번지 중에서 HBE-Combo HI 장비와 연결하여 제어하기 위한 주소 번지는0x2000 0000 - 0x7FFF FFFF 번지로 이 번지에 데이터를 넣었을 때, HBE-Combo ffl 장비의FPGA 모듈에서 ARM Processor 모들에서 나오는 신호를 제어할 있다.참고로 ARM Processor 모듈에서 FPGA 모듈을 연결하기 위한 번지인 0x2000 0000 - 0x7FFFFFFF번지는 실제 FPGA 모듈에서는 0x0000 0000 - Ox5FFFF FFFF 번지로 인식된다는 것을 주의해서 FPGA 모듈에서 인식하도록 해야 한다.
 
